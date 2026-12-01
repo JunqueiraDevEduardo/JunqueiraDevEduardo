@@ -1,8 +1,8 @@
 # ABOUT - ME, Hello, I'm  Junqueira Dev Eduardo!
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=JunqueiraDevEduardo&show_icons=true&theme=radical" alt="JunqueiraDevEduardo GitHub Stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JunqueiraDevEduardo&layout=compact&card_width=320&theme=radical" alt="Top Languages"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=JunqueiraDevEduardo&show_icons=true&theme=radical" alt="JunqueiraDevEduardo GitHub Stats"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=JunqueiraDevEduardo&layout=compact&card_width=320&theme=radical" alt="Top Languages"/>
 </p>
 
 # Languages that I most like for preference:
